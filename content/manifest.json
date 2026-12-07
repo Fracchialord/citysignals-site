@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "contentVersion": 20261129,
+  "contentVersion": 20261208,
   "minimumBuild": 7,
-  "overlayURL": "https://fracchialord.github.io/citysignals-site/content/overlay-20261129.json",
-  "sha256": "15c6e1482c65f7f99361375ea942018dd6bcfa9ff4f941b60ade5c29975386fb",
-  "bytes": 5484391
+  "overlayURL": "https://fracchialord.github.io/citysignals-site/content/overlay-20261208.json",
+  "sha256": "94a77e36192fd1431ba98635e8da778c7de47800987b9bcb6bc829f81667a9e3",
+  "bytes": 5681903
 }
